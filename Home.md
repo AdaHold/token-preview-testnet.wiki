@@ -2,7 +2,7 @@
 
 ## About AdaHold
 
-AdaHold is a truly decentralized token on the Cardano blockchain. The minting and burning of AdaHold as well as AdaHold price are controlled by Plutus smart contract. If you need more technical info about AdaHold tokens like Policy ID, Smart contract address, etc, please visit [Token Info](TokenInfo) Wiki page
+AdaHold is a truly decentralized token on the Cardano blockchain. The minting and burning of AdaHold as well as AdaHold price are controlled by Plutus smart contract. If you need more technical info about AdaHold tokens like Policy ID, Smart contract address, etc, please visit [Token Info](Token-Info) Wiki page
 
 ## Benefits for holders
 
