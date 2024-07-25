@@ -17,7 +17,7 @@ Well, we are going to mint some HOLDs. The follow steps will describe how and wh
       --output-json
     ```
 
-    > Please note that we use `--output-json`, because Treasury UTxO has Inline Datum in the JSON format, like [this file](../blob/main/assets/datum.treasury.json). Since we will need it later, let's save Treasury Inline Datum JSON to a datum.treasury.json file
+    > Please note that we use `--output-json`, because Treasury UTxO has Inline Datum in the JSON format, like [this file](../blob/main/onchain/assets/datum.treasury.json). Since we will need it later, let's save Treasury Inline Datum JSON to a datum.treasury.json file
 
     Let's assume the Treasury UTxO is
 
@@ -61,7 +61,7 @@ Well, we are going to mint some HOLDs. The follow steps will describe how and wh
 
     `0f205eccb0f7ca16e3bb2da157f203e2c70c86e48852a25014b8e753`
 
-    Then we should build token name as described in §2 of [Tokens](/Token-Info#tokens) section
+    Then we should build token name as described in §2 of [Tokens](Token-Info#tokens) section
 
     `0014df100f205eccb0f7ca16e3bb2da157f203e2c70c86e48852a25014b8e753`
 
@@ -85,7 +85,7 @@ Well, we are going to mint some HOLDs. The follow steps will describe how and wh
       --output-json
     ```
 
-    > And note that we again use `--output-json`, because Collateral UTxO like Treasury UTxO also has Inline Datum in the JSON format, like [this file](../blob/main/assets/datum.collateral.json). Since we will also need it later, let's save Collateral Inline Datum JSON to a datum.collateral.json file in case Collateral UTxO was found
+    > And note that we again use `--output-json`, because Collateral UTxO like Treasury UTxO also has Inline Datum in the JSON format, like [this file](../blob/main/onchain/assets/datum.collateral.json). Since we will also need it later, let's save Collateral Inline Datum JSON to a datum.collateral.json file in case Collateral UTxO was found
 
 ## Building minting transaction
 
@@ -135,7 +135,7 @@ Well, we are going to mint some HOLDs. The follow steps will describe how and wh
 
     > Important! The rest of the fields in datum.treasury.json cannot be changed. Otherwise, the transaction will fail.
 
-3.  Now we can build minting TX. All redeemers and other files we need are in the [assets](../blob/main/assets) folder
+3.  Now we can build minting TX. All redeemers and other files we need are in the [assets](../blob/main/onchain/assets) folder
 
     ```
     cardano-cli transaction build \

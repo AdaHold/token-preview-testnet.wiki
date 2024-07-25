@@ -10,7 +10,7 @@ So, in the Preview tesnet the AdaHold Minting policy hash as well as the AdaHold
 
 `c6a4349e2357e50a9d8b6637b04df97b5d494265e9943a3d68b6b2c0`
 
-You can easily find it in the [plutus.json](../blob/main/plutus.json) file.
+You can easily find it in the [plutus.json](../blob/main/onchain/plutus.json) file.
 
 It also means the Stake script address (Treasury reward address) in the Preview tesnet is
 
@@ -24,7 +24,7 @@ Since AdaHold Smart contract is the PlutusV2 Smart Contract, it is possible to u
 
 `c32b10d745f57f71421528e005755b4d21a1991493759d594c3b50b7713a0d8e#1`
 
-on the [Always False](../blob/main/validators/always_false.ak) script address
+on the [Always False](../blob/main/onchain/validators/always_false.ak) script address
 
 ## Tokens
 
@@ -76,4 +76,4 @@ The AdaHold token ticker is `HOLD`. The [logo](https://arweave.net/KYDrF-xorXpMk
 
 ## Decimals
 
-AdaHold token like ADA token has 6 decimal places. 
+AdaHold token like ADA token has 6 decimal places.
